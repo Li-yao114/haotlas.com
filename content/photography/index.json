@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-07-d38de4e2",
+    "title": "最忧郁的麦当劳",
+    "date": "2026-11-29",
+    "summary": "🍔",
+    "tags": [],
+    "lang": "zh",
+    "file": "/content/photography/2026-12-07-d38de4e2.md",
+    "readingMinutes": 1,
+    "sourceSha": "fea40ebd5c422635cc967c7ef81ae8dd901af6b5",
+    "images": [
+      {
+        "source": "8357872a-858d-43d7-a510-68743dc811cb.jpg",
+        "src": "/content/photography/photos/a116dddbfea52b6b-1600.webp",
+        "thumb": "/content/photography/photos/a116dddbfea52b6b-480.webp",
+        "full": "/content/photography/photos/a116dddbfea52b6b-2400.webp",
+        "srcSet": "/content/photography/photos/a116dddbfea52b6b-480.webp 480w, /content/photography/photos/a116dddbfea52b6b-960.webp 960w, /content/photography/photos/a116dddbfea52b6b-1600.webp 1600w, /content/photography/photos/a116dddbfea52b6b-2400.webp 2400w",
+        "width": 6908,
+        "height": 3888,
+        "caption": "",
+        "camera": "SONY ILCE-7CM2",
+        "lens": "16-28mm F2.8 DG DN | Contemporary 022",
+        "aperture": "f/4",
+        "shutter": "1/80 s",
+        "iso": 2000,
+        "focalLength": "19.8 mm",
+        "takenAt": "2026-11-29 12:43:50",
+        "utcOffset": "+08:00",
+        "originalBytes": 20494478,
+        "displayBytes": 44862
+      }
+    ],
+    "cover": "/content/photography/photos/a116dddbfea52b6b-1600.webp"
+  },
+  {
     "slug": "2026-11-25-dda2d801",
     "title": "天府艺术公园",
     "date": "2026-04-22 00:00:00",
